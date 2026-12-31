@@ -57,7 +57,7 @@ Result tables are saved as `results_*.csv` next to the code, so nothing needs re
 | `E_finetune_encoders.ipynb` | Fine-tuned encoders, with and without spectral normalisation |
 | `F_control_and_ensemble.ipynb` | Control for the extra block; deep ensemble |
 | `G_gp_score_checks.ipynb` | GP scores and variance decomposition |
-| `H_figures.ipynb`, `H_lean.ipynb` | Figures (`figs/`) |
+| `H_lean.ipynb` | Main figures; the variance reversal is in `figs/fig_mirror_raw.png` |
 | `utils.py`, `gp_heads.py`, `finetune.py`, `figures.py` | Shared code |
 
 ### Follow-up: main results (`followup/`)
